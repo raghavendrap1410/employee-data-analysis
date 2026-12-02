@@ -1,0 +1,11 @@
+Employee_ID,Employee,Department,Salary,Experience
+E101,Ravi,IT,45000.0,2
+E102,Kiran,IT,55000.0,3
+E103,Meena,HR,52000.0,2
+E104,Suresh,HR,65000.0,5
+E105,Rahul,Sales,35000.0,1
+E106,Priya,Sales,48000.0,3
+E107,Arjun,IT,60000.0,4
+E108,Divya,HR,42000.0,2
+E109,Vijay,Sales,49777.78,3
+E110,Kavya,Unknown,46000.0,2

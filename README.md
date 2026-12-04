@@ -55,6 +55,24 @@ Created the following charts:
 - cleaned_employee_data.csv – Cleaned employee dataset.
 - README.md – Project documentation.
 
+## Power BI Dashboard
+
+Created an interactive Employee Analytics Dashboard using Microsoft Power BI.
+
+### Key Features
+- Total Employees KPI
+- Average Salary KPI
+- Maximum Salary KPI
+- Department-wise Average Salary
+- Employee Count by Department
+- Experience vs Salary Analysis
+
+### Tools Used
+- Microsoft Power BI
+- Power Query
+- DAX
+- CSV Dataset
+
 ## Conclusion
 This project demonstrates practical skills in Python programming, data cleaning, exploratory data analysis, data visualization, and business insight generation.
 
